@@ -107,7 +107,7 @@ async def on_ready():
     # Google AI Studio (Dùng Key Google chính chủ)
     app_commands.Choice(name="[Google] Gemini 3.5 Flash-Lite", value="gemini-3.5-flash-lite"),
     app_commands.Choice(name="[Google] Gemini 3.8 Flash", value="gemini-3.8-flash"),
-    app_commands.Choice(name="[Google] Gemma 4 31B", value="gemma-4-31b-it"),
+    app_commands.Choice(name="[Google] Gemini 4 Hydrogen", value="gemini-4-hydrogen"),
     
     # OpenRouter Free Models
     app_commands.Choice(name="[OpenRouter] Nemotron 3 Ultra (Free)", value="nvidia/nemotron-3-ultra-550b-a55b:free"),
