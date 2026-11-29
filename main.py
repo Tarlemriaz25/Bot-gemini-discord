@@ -49,7 +49,7 @@ SYSTEM_PROMPT = (
 # --- 3. HÀM ĐIỀU HƯỚNG GỌI AI ---
 def ask_ai(prompt, model_name):
     # Danh sách các model chạy trực tiếp qua Google AI Studio SDK
-    GOOGLE_DIRECT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
+    GOOGLE_DIRECT_MODELS = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-4-hydrogen"]
 
     # Nhóm 1: Gọi Trực Tiếp Qua Google AI Studio SDK
     if model_name in GOOGLE_DIRECT_MODELS or model_name.startswith("gemini"):
@@ -105,7 +105,7 @@ async def on_ready():
 @bot.tree.command(name="model", description="Chọn mô hình AI Chat")
 @app_commands.choices(selected_model=[
     # Google AI Studio (Dùng Key Google chính chủ)
-    app_commands.Choice(name="[Google] Gemini 3.5 Flash-Lite", value="gemini-3.5-flash-lite"),
+    app_commands.Choice(name="[Google] Gemini 3.6 Flash", value="gemini-3.6-flash"),
     app_commands.Choice(name="[Google] Gemini 3.8 Flash", value="gemini-3.8-flash"),
     app_commands.Choice(name="[Google] Gemini 4 Hydrogen", value="gemini-4-hydrogen"),
     
